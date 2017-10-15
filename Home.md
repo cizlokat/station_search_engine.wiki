@@ -1,1 +1,2 @@
+# Station search engine
 Najde a zobrazí nejbližší zastávky MHD podle zadaných kritérií (např. číslo spoje, cílová stanice). Dále bude možné zobrazit spoje, kterými lze ze zastávky jet, časy odjezdů atd.
